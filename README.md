@@ -188,6 +188,7 @@ Name | Description
 [DevOps Bookmarks](http://www.devopsbookmarks.com) | NSIA
 [CNCF Cloud Native Interactive Landscape](https://landscape.cncf.io) | CNCF's recommended path through the cloud native landscape
 [DevOpsBookmarks](https://www.devopsbookmarks.org) | To discover tools in the devops landscape.
+[HashiCorp Releases Security MCP](https://github.com/theluckystrike/hashicorp-releases-security-mcp) | Live HashiCorp Releases API versions, builds, and SHA256 checksums for Terraform, Vault, Consul, Nomad, and Packer over MCP
 
 ## Interactive practice and learning sites
 
