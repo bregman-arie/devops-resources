@@ -379,6 +379,7 @@ Note: "Provisioning" tools can be used to perform configuration management to so
 - [ ] Security
   - [ ] [Vault](https://www.vaultproject.io) - "Secure, store and tightly control access to tokens, passwords, certificates, encryption keys for protecting secrets..."
   - [ ] [Open Policy Agent](https://www.openpolicyagent.org) - "Flexible, fine-grained control for administrators across the stack"
+  - [ ] [vpsguard](https://github.com/juw3x/vpsguard) - Zero-dependency Go CLI security auditor for Linux VPS, Docker & TLS hosts.
 
 - [ ] Code review 
   - [ ] Gerrit - Code Review system
