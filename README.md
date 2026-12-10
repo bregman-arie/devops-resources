@@ -188,6 +188,7 @@ Name | Description
 [DevOps Bookmarks](http://www.devopsbookmarks.com) | NSIA
 [CNCF Cloud Native Interactive Landscape](https://landscape.cncf.io) | CNCF's recommended path through the cloud native landscape
 [DevOpsBookmarks](https://www.devopsbookmarks.org) | To discover tools in the devops landscape.
+[oleg-x402-tools](https://x402.fored.id) | Deterministic x402 payment-gated security and developer utility APIs & MCP tools.
 
 ## Interactive practice and learning sites
 
